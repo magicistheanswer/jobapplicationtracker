@@ -1,5 +1,27 @@
 [
   {
+    "title": "Adobe Experience Platform Architect",
+    "company": "Experis (ManpowerGroup), client undisclosed",
+    "location": "Remote, Poland (Krakow-listed; B2B contract; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://justjoin.it/job-offer/experis-manpower-group-adobe-experience-platform-architect-krakow-architecture",
+    "source": "Web",
+    "date_found": "2026-12-02",
+    "fit_note": "Senior, fully remote AEP architect role on a B2B contract (about USD 45-55/h net per justjoin.it); architect-level work on the platform he owns end to end at CSS. Caveat: staffing-agency contract tied to Poland, so working from Switzerland may not qualify; one copy is tagged 'New' but another shows May 2025, so posting date and open status are unverified (page could not be fetched).",
+    "issue_number": 95
+  },
+  {
+    "title": "Adobe Experience Platform (AEP) Architect",
+    "company": "Blue Acorn iCi",
+    "location": "Remote (US-listed; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://builtin.com/job/aep-adobe-experience-platform-architect/7954530",
+    "source": "Web",
+    "date_found": "2026-12-02",
+    "fit_note": "Senior AEP architect at a large Adobe partner, needing 3+ years hands-on AEP incl. RT-CDP plus AJO, CJA, Web SDK or Data Distiller, with an enablement component (mentoring architects, consultants and client teams); architecture plus hands-on and enablement, matching his target (USD 140-195k). Caveat: US-remote, likely needing US work authorization; different from the Blue Acorn EMEA enterprise architect already tracked; page could not be fetched, so posting date and open status are unverified.",
+    "issue_number": 96
+  },
+  {
     "title": "Senior Director, Marketing Technology",
     "company": "Bounteous",
     "location": "Remote (US-listed; eligibility from Switzerland unverified)",
@@ -218,27 +240,5 @@
     "date_found": "2026-11-18",
     "fit_note": "Data architect role for an Adobe Campaign Classic to AJO migration, remote anywhere in EMEA with Central Europe preferred; mirrors his own Campaign-to-AJO migration at CSS and works from Lucerne. Caveat: 1-3 year contract via a staffing firm with occasional travel; one listing mentions US Central Time collaboration hours; page could not be fetched, so seniority, open status and posting date are unverified.",
     "issue_number": 75
-  },
-  {
-    "title": "Martech Architect Lead (Location Flexible)",
-    "company": "RSM US LLP",
-    "location": "US, location flexible (Chicago, Dallas, Denver, Edison, Minneapolis, New York, Philadelphia, Seattle; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://jobs.rsmus.com/posting/martech-architect-lead-location-flexible/JR119832/",
-    "source": "Web",
-    "date_found": "2026-11-17",
-    "fit_note": "In-house Associate Director-level architect owning RSM's whole martech ecosystem (AEP, CJA, Dynamics 365, marketing automation, web analytics), connecting CJA to an incoming CDP with identity and governance standards, and choosing a journey orchestration platform (AJO, Braze or similar); a close match to his solo AEP-stack ownership, with strategy plus hands-on (USD 126.5-223.9k). Caveat: US-only 'location flexible' role, likely needing US work authorization; page could not be fetched, so open status and posting date are unverified.",
-    "issue_number": 73
-  },
-  {
-    "title": "AEP Architect - CJA Specialist",
-    "company": "Purple Digital (recruiter)",
-    "location": "Remote (UK or US)",
-    "work_mode": "remote",
-    "url": "https://www.purpledigital.io/live-roles/aep-architect---cja-specialist",
-    "source": "Web",
-    "date_found": "2026-11-17",
-    "fit_note": "AEP architect role focused on CJA, listed as UK-remote or US-remote; matches his AEP and CJA depth at architect level. Caveat: recruiter listing with the end client not named; UK-remote probably needs UK right to work; page could not be fetched, so scope, seniority, open status and posting date are unverified.",
-    "issue_number": 74
   }
 ]
