@@ -1,5 +1,27 @@
 [
   {
+    "title": "CDP Architect",
+    "company": "Dentsu Creative (dentsu)",
+    "location": "Remote or hybrid, US (New York-listed; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.builtinnyc.com/job/cdp-architect/11767258",
+    "source": "Web",
+    "date_found": "2026-12-03",
+    "fit_note": "Senior CDP architect expecting hands-on depth in an enterprise CDP, preferably Adobe Experience Platform with Real-Time CDP and Journey Optimizer, plus an Expert-level certification (e.g. RT-CDP Developer Expert) within six months; architecture plus hands-on on exactly his stack (Built In shows USD 151-175k, posted ~17 days ago). Caveat: US-listed (likely needs US work authorization); page could not be fetched, so open status is unverified.",
+    "issue_number": 97
+  },
+  {
+    "title": "Lead CDP Architect",
+    "company": "Bounteous",
+    "location": "Remote, Canada (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://builtin.com/job/lead-cdp-architect/8705529",
+    "source": "Web",
+    "date_found": "2026-12-03",
+    "fit_note": "Lead-level architect owning the architecture and implementation of customer data platforms with a focus on data governance and security, at a large Adobe partner (Built In shows CAD 118-159k; posted ~4 days ago per search snippet); architect-plus-builder role in his CDP area. Caveat: Canada-remote (Bounteous says it sponsors visas for eligible candidates), the stack may be broader than Adobe (Analytics, GA4, BigQuery, Snowflake); a US contract twin exists at builtin.com/job/lead-cdp-architect-contract/8718521; page could not be fetched, so open status is unverified.",
+    "issue_number": 98
+  },
+  {
     "title": "Adobe Experience Platform Architect",
     "company": "Experis (ManpowerGroup), client undisclosed",
     "location": "Remote, Poland (Krakow-listed; B2B contract; eligibility from Switzerland unverified)",
@@ -229,16 +251,5 @@
     "date_found": "2026-11-20",
     "fit_note": "Principal-level Adobe architect for RT-CDP and AEP at a large Adobe partner; principal seniority with architecture leadership plus hands-on platform work, matching his target. Caveat: listed remote in the United States, likely needing US work authorization; page could not be fetched, so scope, posting date and open status are unverified.",
     "issue_number": 79
-  },
-  {
-    "title": "Data Architect (Adobe Campaign Classic to Adobe Journey Optimizer)",
-    "company": "Allshore Talent",
-    "location": "Remote, EMEA only (Central Europe preferred)",
-    "work_mode": "remote",
-    "url": "https://freehire.me/jobs/data-architect-adobe-campaign-classic-to-adobe-journey-optimizer-emea-only-allshore-talent-dunawxew",
-    "source": "Web",
-    "date_found": "2026-11-18",
-    "fit_note": "Data architect role for an Adobe Campaign Classic to AJO migration, remote anywhere in EMEA with Central Europe preferred; mirrors his own Campaign-to-AJO migration at CSS and works from Lucerne. Caveat: 1-3 year contract via a staffing firm with occasional travel; one listing mentions US Central Time collaboration hours; page could not be fetched, so seniority, open status and posting date are unverified.",
-    "issue_number": 75
   }
 ]
