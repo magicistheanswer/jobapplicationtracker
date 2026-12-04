@@ -1,5 +1,27 @@
 [
   {
+    "title": "Adobe Experience Cloud Architect",
+    "company": "Undisclosed client (via Dice)",
+    "location": "100% remote, US-listed (NY/NJ residents preferred; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/859e1e9b-88d1-4443-aa8c-e0888e6cb51b",
+    "source": "Web",
+    "date_found": "2026-12-04",
+    "fit_note": "Long-term contract defining the architecture strategy across AEP, Real-Time CDP, CJA, AJO, Adobe Target, Offer Decisioning and Adobe Analytics, needing deep technical and functional expertise; architect-plus-builder work on exactly the stack he owns at CSS. Caveat: US contract (likely US work authorization or C2C setup), employer unnamed; page could not be fetched, so posting date, pay and open status are unverified.",
+    "issue_number": 99
+  },
+  {
+    "title": "Sr Manager / Architect AEP (AJO / RT-CDP)",
+    "company": "Systems Management Group, Inc. (client undisclosed, via Dice)",
+    "location": "Remote, US-listed (EST/CST hours; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/5e8acf56-e30f-4083-a3d8-fa9b591f4369",
+    "source": "Web",
+    "date_found": "2026-12-04",
+    "fit_note": "Senior manager/architect role (12+ years) driving end-to-end AEP and AJO implementations, with hands-on RT-CDP setup, schema development, data pipeline configuration and Data Distiller; a lead/architect role that keeps strong hands-on work, matching his AJO migration and RT-CDP ownership. Caveat: US staffing listing on US time zones (likely US work authorization); duplicate postings exist (e.g. dice.com/job-detail/fc1aac8b-0e9a-4e1b-8a9c-3b84457f06c3); page could not be fetched, so posting date and open status are unverified.",
+    "issue_number": 100
+  },
+  {
     "title": "CDP Architect",
     "company": "Dentsu Creative (dentsu)",
     "location": "Remote or hybrid, US (New York-listed; eligibility from Switzerland unverified)",
