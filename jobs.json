@@ -99,17 +99,6 @@
     "issue_number": 92
   },
   {
-    "title": "Architect, Software Engineering (Adobe AEP Architect)",
-    "company": "DEPT",
-    "location": "Remote (US: NY/CA/IL-listed; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://job-boards.greenhouse.io/dept/jobs/8247146",
-    "source": "Web",
-    "date_found": "2026-11-28",
-    "fit_note": "AEP-focused architect at a large Adobe agency: technical leader on customer engagements, defining solution architecture and leading Adobe implementations, plus growing the architecture practice; architecture plus hands-on, matching his target. Caveat: US-remote listing (likely needs US work authorization); a related DEPT AJO/AEP/RT-CDP architect role shows a USD 138-183k range, but pay for this posting is unconfirmed; page could not be fetched, so posting date and open status are unverified.",
-    "issue_number": 91
-  },
-  {
     "title": "Solution Architect – Adobe Journey Optimizer B2B",
     "company": "Blue Acorn iCi",
     "location": "Remote, US-listed (eligibility from Switzerland unverified)",
@@ -218,5 +207,38 @@
     "date_found": "2026-12-12",
     "fit_note": "Long-term remote AEP architect contract; architecture role on his core platform. Caveat: search snippets also mention Unica and AEM skills, so the scope may lean toward broader Adobe/marketing-tech delivery; pay, client and open status unverified (page could not be fetched).",
     "issue_number": 110
+  },
+  {
+    "title": "Adobe Architect || Remote",
+    "company": "VeridianTech (client undisclosed, via Dice)",
+    "location": "Remote, US-listed 12+ month contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/8bf982f9-3696-4e81-be41-bea784b6b203",
+    "source": "Web",
+    "date_found": "2026-12-13",
+    "fit_note": "Adobe Experience Cloud technical architect role spanning AEP, Adobe Analytics and Adobe personalization/decisioning tools plus integration architecture across APIs, analytics, personalization and identity systems (posted ~10 hours before this scan per search snippet); architecture across the Adobe stack he owns at CSS. Caveat: US staffing contract; asks for TOGAF and AWS/Azure architect certifications plus 10+ years of web architecture/CMS work in regulated sectors (healthcare/finance), so it may lean toward AEM/web architecture; rate and open status unverified (page could not be fetched).",
+    "issue_number": 111
+  },
+  {
+    "title": "Adobe Architect (AEP/AJO/CJA)",
+    "company": "Diversified Technology, Inc. (via Dice)",
+    "location": "Remote, US-listed (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/5265f5c7-a5dc-49fc-802f-e274cf5c3070",
+    "source": "Web",
+    "date_found": "2026-12-13",
+    "fit_note": "Architect role with AEP as the primary skill (advanced, 6-9 years) and separate AEP, AJO and CJA architect responsibilities; exactly the AEP/AJO/CJA combination he runs solo at CSS. Caveat: US listing (likely US work authorization); contract terms, rate and posting date not stated; page could not be fetched, so open status is unverified.",
+    "issue_number": 112
+  },
+  {
+    "title": "AJO Architect",
+    "company": "Alrek Business Solutions, Inc. (client undisclosed, via Dice)",
+    "location": "Remote, US-listed 6+ month contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/6dec1917-ce3d-4620-89cb-5a8665310059",
+    "source": "Web",
+    "date_found": "2026-12-13",
+    "fit_note": "Advanced Adobe Journey Optimizer architecture role (journey patterns, event model design, AEP profile consumption, AEM integration), with AJO or AEP Architect certification preferred (posted ~6 days ago per search snippet); builds directly on his Campaign-to-AJO migration. Caveat: US staffing contract asking for 12+ years of data architecture experience (more than his 9+); rate and open status unverified (page could not be fetched).",
+    "issue_number": 113
   }
 ]
