@@ -1,5 +1,38 @@
 [
   {
+    "title": "Adobe Experience Platform (AXP) Architect",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/79c477c7-c69c-4292-a5cd-0ad9860195b4",
+    "source": "Web",
+    "date_found": "2026-12-16",
+    "fit_note": "Architect role asking for 8-12+ years in MarTech, data or digital architecture plus technical-lead or solution-architect experience on large Adobe Experience Platform programs, Adobe certification preferred (USD ~70/h, posted ~5 hours before this scan per search snippet); lead-architect work on his core platform that still keeps hands-on depth. Caveat: US contract (likely US work authorization); client and duration not stated; page could not be fetched, so full scope and open status are unverified.",
+    "issue_number": 118
+  },
+  {
+    "title": "AEP/AJO/CJA Architect (Remote Consultant)",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/61a0ed12-6d77-4797-8659-92a61aba63e6",
+    "source": "Web",
+    "date_found": "2026-12-16",
+    "fit_note": "Remote consultant designing and overseeing a customer data platform on Adobe Real-Time CDP, covering ingestion, identity resolution and governance and working with the AJO and CJA teams; architecture across the exact RT-CDP/AJO/CJA trio he owns solo at CSS. Caveat: US contract; title, rate, seniority and posting date come from search snippets only (page could not be fetched), so open status is unverified.",
+    "issue_number": 119
+  },
+  {
+    "title": "AEP Architect (RTCDP / CJA / AJO / Data Distiller SME)",
+    "company": "Undisclosed client (via Dice)",
+    "location": "US-listed; remote surfaced in search but not confirmed (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/6acb0ba4-6b9b-4d1d-b1d2-5cd92c4667bc",
+    "source": "Web",
+    "date_found": "2026-12-16",
+    "fit_note": "Client-facing AEP architect needing SME-level experience in RTCDP, CJA, AJO and Data Distiller (12+ year profiles preferred); a senior architect role on the full stack he runs, with an advisory component. Caveat: US contract; work mode not confirmed (a similar Dice listing describes an 'onsite lead' despite a Remote label), and 12+ years exceeds his 9+; page could not be fetched, so pay and open status are unverified.",
+    "issue_number": 120
+  },
+  {
     "title": "Adobe Journey Optimizer Architect (AJO Architect)",
     "company": "Hudson Manpower (client undisclosed)",
     "location": "Remote, US-listed (Dallas, TX); contract (eligibility from Switzerland unverified)",
@@ -20,6 +53,171 @@
     "date_found": "2026-12-15",
     "fit_note": "Multi-solution architect at a large Adobe partner owning architecture design, configuration, testing and deployment across Adobe Experience Cloud products (Analytics, Target, Campaign and more), plus architecture documentation and estimation; architect who still builds, with multiple Adobe certifications preferred. Caveat: US/Canada remote with some client travel; scope may lean toward older Experience Cloud tools (Audience Manager, AEM) rather than AEP/CJA/AJO; posting date, pay and open status unverified (page could not be fetched).",
     "issue_number": 117
+  },
+  {
+    "title": "Lead Architect (AJO Platform Architect)",
+    "company": "Undisclosed (via Dice; same role appears as Accolite Digital / Bounteous x Accolite)",
+    "location": "Remote, United States-listed contract, ~10 hours/week (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/f3507a56-4327-40cf-83fb-2e91572f55f6",
+    "source": "Web",
+    "date_found": "2026-12-14",
+    "fit_note": "Part-time lead architect on a Digital Experience Platforms / MarTech team covering journey orchestration, CDP, loyalty and offer management: leads client discovery, turns business goals into technical specs and oversees build, test and deployment; needs 2+ years of journey orchestration (1+ on AJO) and leadership of 3+ AJO implementations, so it fits his Campaign-to-AJO migration and could run as a side engagement. Caveat: US contract at ~10 h/week; pay not stated; page could not be fetched, so posting date and open status are unverified.",
+    "issue_number": 114
+  },
+  {
+    "title": "Adobe Journey Optimizer (AJO) Implementation & Architecture Lead",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed contract (W2; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/42b87655-4b14-4e41-a199-4ce258603d7a",
+    "source": "Web",
+    "date_found": "2026-12-14",
+    "fit_note": "Senior lead (10+ years) who designs and delivers the AJO platform end to end, combining architecture ownership with hands-on implementation; the architect-who-still-builds profile he is after, on the AJO stack he is rolling out at CSS. Caveat: US W2 contract (US work authorization effectively required); several duplicate Dice listings exist (e.g. dice.com/job-detail/f5c83619-8b66-467b-86b2-b311209c206b); rate and posting date not stated; page could not be fetched, so open status is unverified.",
+    "issue_number": 115
+  },
+  {
+    "title": "Adobe Architect || Remote",
+    "company": "VeridianTech (client undisclosed, via Dice)",
+    "location": "Remote, US-listed 12+ month contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/8bf982f9-3696-4e81-be41-bea784b6b203",
+    "source": "Web",
+    "date_found": "2026-12-13",
+    "fit_note": "Adobe Experience Cloud technical architect role spanning AEP, Adobe Analytics and Adobe personalization/decisioning tools plus integration architecture across APIs, analytics, personalization and identity systems (posted ~10 hours before this scan per search snippet); architecture across the Adobe stack he owns at CSS. Caveat: US staffing contract; asks for TOGAF and AWS/Azure architect certifications plus 10+ years of web architecture/CMS work in regulated sectors (healthcare/finance), so it may lean toward AEM/web architecture; rate and open status unverified (page could not be fetched).",
+    "issue_number": 111
+  },
+  {
+    "title": "Adobe Architect (AEP/AJO/CJA)",
+    "company": "Diversified Technology, Inc. (via Dice)",
+    "location": "Remote, US-listed (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/5265f5c7-a5dc-49fc-802f-e274cf5c3070",
+    "source": "Web",
+    "date_found": "2026-12-13",
+    "fit_note": "Architect role with AEP as the primary skill (advanced, 6-9 years) and separate AEP, AJO and CJA architect responsibilities; exactly the AEP/AJO/CJA combination he runs solo at CSS. Caveat: US listing (likely US work authorization); contract terms, rate and posting date not stated; page could not be fetched, so open status is unverified.",
+    "issue_number": 112
+  },
+  {
+    "title": "AJO Architect",
+    "company": "Alrek Business Solutions, Inc. (client undisclosed, via Dice)",
+    "location": "Remote, US-listed 6+ month contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/6dec1917-ce3d-4620-89cb-5a8665310059",
+    "source": "Web",
+    "date_found": "2026-12-13",
+    "fit_note": "Advanced Adobe Journey Optimizer architecture role (journey patterns, event model design, AEP profile consumption, AEM integration), with AJO or AEP Architect certification preferred (posted ~6 days ago per search snippet); builds directly on his Campaign-to-AJO migration. Caveat: US staffing contract asking for 12+ years of data architecture experience (more than his 9+); rate and open status unverified (page could not be fetched).",
+    "issue_number": 113
+  },
+  {
+    "title": "AEP Solution Architect -- Remote Job",
+    "company": "KPG99 Inc. (client undisclosed, via Dice)",
+    "location": "Remote, US-listed contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/78230679-f22a-43c9-92db-c118a9adc64b",
+    "source": "Web",
+    "date_found": "2026-12-12",
+    "fit_note": "Solution architect role requiring expertise across RT-CDP, AJO and CJA plus marketing-strategy knowledge, with AEP/RTCDP/AJO/CJA certifications required (client pays for them); the exact stack he owns at CSS, with a strategy component. Caveat: US staffing contract; rate, posting date and open status unverified (page could not be fetched).",
+    "issue_number": 108
+  },
+  {
+    "title": "AEP Data Architect !!! Remote",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed 12-week contract, ~20 h/week (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/eff9ec9d-8106-4dba-aaa2-f642d292533d",
+    "source": "Web",
+    "date_found": "2026-12-12",
+    "fit_note": "Designs end-to-end AEP architecture from ingestion and identity resolution to activation, plus integration with CRM, ERP and data lakes (USD 80-90/h, C2C or independent per search snippet); hands-on architecture work that could run as a part-time side engagement. Caveat: short US contract; details from a search summary, page could not be fetched, open status unverified.",
+    "issue_number": 109
+  },
+  {
+    "title": "AEP Architect",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed 12-month contract, no travel (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/1255769e-dd52-41cc-b567-4c535eb96ec7",
+    "source": "Web",
+    "date_found": "2026-12-12",
+    "fit_note": "Long-term remote AEP architect contract; architecture role on his core platform. Caveat: search snippets also mention Unica and AEM skills, so the scope may lean toward broader Adobe/marketing-tech delivery; pay, client and open status unverified (page could not be fetched).",
+    "issue_number": 110
+  },
+  {
+    "title": "Adobe Journey Optimizer (AJO) Architect - Remote",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed long-term contract (W2 only; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/b1d451fe-4b7c-4d7d-ae13-61ecc9eb4a09",
+    "source": "Web",
+    "date_found": "2026-12-11",
+    "fit_note": "Framed as a Lead Experience Architect role focused on Adobe Journey Optimizer and next-best-action (NBA) enablement, with AJO named as the top must-have and AJO subject-matter expertise valued over a formal architect title; lead-plus-enablement work building on his Campaign-to-AJO migration at CSS. Caveat: US W2-only contract (US work authorization effectively required); client, rate and posting date not stated; page could not be fetched, so open status is unverified.",
+    "issue_number": 106
+  },
+  {
+    "title": "AEP Enterprise Architect !!! Remote",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed 12-month contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/8edb3cf6-ba24-4fe3-b74d-4df65121cab1",
+    "source": "Web",
+    "date_found": "2026-12-11",
+    "fit_note": "Enterprise architect role asking for 10+ years in enterprise architecture with 3-5+ years on Adobe Experience Platform, focused on Real-Time CDP, data collection and activation (USD 70-80/h per search snippet; C2C, W2 or independent contract); enterprise-level architecture on the RT-CDP stack he owns, a step toward the strategic side. Caveat: US contract; details come from a search summary that may blend similar Dice listings (another 'AEP Enterprise Architect' posting is onsite), so scope, rate and open status are unverified (page could not be fetched).",
+    "issue_number": 107
+  },
+  {
+    "title": "Remote - Digital Architect AEP (Adobe Experience Platform)",
+    "company": "Undisclosed telecom client (via Dice)",
+    "location": "100% remote, US-listed contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/eb3d04d7-b6e0-46e5-8ad6-59aa8a43bd5e",
+    "source": "Web",
+    "date_found": "2026-12-10",
+    "fit_note": "Digital architect designing system and application architectures on Adobe Experience Platform for digital experience goals and advising senior client leadership (USD 70-80/h, posted ~14 hours before this scan per search snippet); architecture-plus-advisory work on his core platform, a step toward the strategic side. Caveat: US contract (IC/W2/C2C, likely US work authorization), telecom domain experience asked for, occasional travel; client unnamed; page could not be fetched, so full scope and open status are unverified.",
+    "issue_number": 105
+  },
+  {
+    "title": "Adobe Multi-Solution Architects (100% remote, ASAP, 12+ months)",
+    "company": "Wynwood Tech LLC (for an undisclosed German tech company)",
+    "location": "100% remote (client is a German tech company; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.mediabistro.com/jobs/2379876503-adobe-multi-solution-architects-100-remote-asap-12-months",
+    "source": "Web",
+    "date_found": "2026-12-09",
+    "fit_note": "Long-term freelance/contract engagement (12+ months, ASAP start, extension possible) for multiple Adobe multi-solution architects, with RT-CDP, AJO and CJA required plus team-lead experience; architect-plus-lead work on exactly the stack he owns at CSS, and a European client in his time zone. Caveat: recruiter repost (Wynwood Tech, US) with the client unnamed; freelance only, rate and posting date not stated; a twin listing exists at jobs.disabilitytalent.org/jobs/486031080-remote-adobe-experience-cloud-multi-solution-architect; page could not be fetched, so open status is unverified.",
+    "issue_number": 104
+  },
+  {
+    "title": "Solution Architect – Adobe Journey Optimizer B2B",
+    "company": "Blue Acorn iCi",
+    "location": "Remote, US-listed (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.builtinboston.com/job/solution-architect-adobe-journey-optimizer-b2b/9888452",
+    "source": "Web",
+    "date_found": "2026-12-07",
+    "fit_note": "Senior solution architect leading the strategy, architecture and delivery of enterprise B2B marketing transformations on AJO B2B with AEP, mentoring architects and consultants (Built In shows USD 140-195k, posted ~6 days ago); strategy-plus-architecture role building on his AJO migration experience. Caveat: US-remote (likely US work authorization), B2B focus brings Marketo/Salesforce into scope; another aggregator dates it to July, so it may be a repost; page could not be fetched, so open status is unverified.",
+    "issue_number": 101
+  },
+  {
+    "title": "Senior Adobe Solution Architect (100% Remote)",
+    "company": "Allshore Talent",
+    "location": "Remote; listed countries include several EMEA ones (e.g. Poland, Romania, Latvia, Lithuania, Serbia) plus LATAM; Switzerland not confirmed",
+    "work_mode": "remote",
+    "url": "https://allshoretalent.recruitee.com/o/adobe-solution-architect-100-remote",
+    "source": "Web",
+    "date_found": "2026-12-07",
+    "fit_note": "Senior Adobe solution architect role (7+ years in solution architecture, Adobe consulting, martech or data engineering) from the staffing firm behind several Adobe CJA/AEP architect engagements; architect-level work across the Adobe stack. Caveat: contract via a staffing firm; country list may not include Switzerland and a dailyremote copy lists US/Uruguay; posting date, scope and open status unverified (page could not be fetched).",
+    "issue_number": 102
+  },
+  {
+    "title": "Adobe Experience Platform Architect (AEP/AJO)",
+    "company": "Antal Sp. z o.o.",
+    "location": "100% remote, Region: Europe (B2B contract; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://freehire.me/jobs/adobe-experience-platform-consultant-aep-ajo-antal-sp-z-o-o-s2bert7c",
+    "source": "Web",
+    "date_found": "2026-12-07",
+    "fit_note": "Fully remote, Europe-wide AEP/AJO architect role on a B2B contract, on exactly the AEP and Journey Optimizer stack he runs at CSS. Caveat: recruiter (Antal, Poland) listing posted Sep 23, 2026 per the aggregator, so it may already be filled; seniority, client and pay not stated; page could not be fetched, so open status is unverified.",
+    "issue_number": 103
   },
   {
     "title": "Adobe Experience Cloud Architect",
@@ -86,170 +284,5 @@
     "date_found": "2026-12-02",
     "fit_note": "Senior AEP architect at a large Adobe partner, needing 3+ years hands-on AEP incl. RT-CDP plus AJO, CJA, Web SDK or Data Distiller, with an enablement component (mentoring architects, consultants and client teams); architecture plus hands-on and enablement, matching his target (USD 140-195k). Caveat: US-remote, likely needing US work authorization; different from the Blue Acorn EMEA enterprise architect already tracked; page could not be fetched, so posting date and open status are unverified.",
     "issue_number": 96
-  },
-  {
-    "title": "Solution Architect – Adobe Journey Optimizer B2B",
-    "company": "Blue Acorn iCi",
-    "location": "Remote, US-listed (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.builtinboston.com/job/solution-architect-adobe-journey-optimizer-b2b/9888452",
-    "source": "Web",
-    "date_found": "2026-12-07",
-    "fit_note": "Senior solution architect leading the strategy, architecture and delivery of enterprise B2B marketing transformations on AJO B2B with AEP, mentoring architects and consultants (Built In shows USD 140-195k, posted ~6 days ago); strategy-plus-architecture role building on his AJO migration experience. Caveat: US-remote (likely US work authorization), B2B focus brings Marketo/Salesforce into scope; another aggregator dates it to July, so it may be a repost; page could not be fetched, so open status is unverified.",
-    "issue_number": 101
-  },
-  {
-    "title": "Senior Adobe Solution Architect (100% Remote)",
-    "company": "Allshore Talent",
-    "location": "Remote; listed countries include several EMEA ones (e.g. Poland, Romania, Latvia, Lithuania, Serbia) plus LATAM; Switzerland not confirmed",
-    "work_mode": "remote",
-    "url": "https://allshoretalent.recruitee.com/o/adobe-solution-architect-100-remote",
-    "source": "Web",
-    "date_found": "2026-12-07",
-    "fit_note": "Senior Adobe solution architect role (7+ years in solution architecture, Adobe consulting, martech or data engineering) from the staffing firm behind several Adobe CJA/AEP architect engagements; architect-level work across the Adobe stack. Caveat: contract via a staffing firm; country list may not include Switzerland and a dailyremote copy lists US/Uruguay; posting date, scope and open status unverified (page could not be fetched).",
-    "issue_number": 102
-  },
-  {
-    "title": "Adobe Experience Platform Architect (AEP/AJO)",
-    "company": "Antal Sp. z o.o.",
-    "location": "100% remote, Region: Europe (B2B contract; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://freehire.me/jobs/adobe-experience-platform-consultant-aep-ajo-antal-sp-z-o-o-s2bert7c",
-    "source": "Web",
-    "date_found": "2026-12-07",
-    "fit_note": "Fully remote, Europe-wide AEP/AJO architect role on a B2B contract, on exactly the AEP and Journey Optimizer stack he runs at CSS. Caveat: recruiter (Antal, Poland) listing posted Sep 23, 2026 per the aggregator, so it may already be filled; seniority, client and pay not stated; page could not be fetched, so open status is unverified.",
-    "issue_number": 103
-  },
-  {
-    "title": "Adobe Multi-Solution Architects (100% remote, ASAP, 12+ months)",
-    "company": "Wynwood Tech LLC (for an undisclosed German tech company)",
-    "location": "100% remote (client is a German tech company; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.mediabistro.com/jobs/2379876503-adobe-multi-solution-architects-100-remote-asap-12-months",
-    "source": "Web",
-    "date_found": "2026-12-09",
-    "fit_note": "Long-term freelance/contract engagement (12+ months, ASAP start, extension possible) for multiple Adobe multi-solution architects, with RT-CDP, AJO and CJA required plus team-lead experience; architect-plus-lead work on exactly the stack he owns at CSS, and a European client in his time zone. Caveat: recruiter repost (Wynwood Tech, US) with the client unnamed; freelance only, rate and posting date not stated; a twin listing exists at jobs.disabilitytalent.org/jobs/486031080-remote-adobe-experience-cloud-multi-solution-architect; page could not be fetched, so open status is unverified.",
-    "issue_number": 104
-  },
-  {
-    "title": "Remote - Digital Architect AEP (Adobe Experience Platform)",
-    "company": "Undisclosed telecom client (via Dice)",
-    "location": "100% remote, US-listed contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/eb3d04d7-b6e0-46e5-8ad6-59aa8a43bd5e",
-    "source": "Web",
-    "date_found": "2026-12-10",
-    "fit_note": "Digital architect designing system and application architectures on Adobe Experience Platform for digital experience goals and advising senior client leadership (USD 70-80/h, posted ~14 hours before this scan per search snippet); architecture-plus-advisory work on his core platform, a step toward the strategic side. Caveat: US contract (IC/W2/C2C, likely US work authorization), telecom domain experience asked for, occasional travel; client unnamed; page could not be fetched, so full scope and open status are unverified.",
-    "issue_number": 105
-  },
-  {
-    "title": "Adobe Journey Optimizer (AJO) Architect - Remote",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed long-term contract (W2 only; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/b1d451fe-4b7c-4d7d-ae13-61ecc9eb4a09",
-    "source": "Web",
-    "date_found": "2026-12-11",
-    "fit_note": "Framed as a Lead Experience Architect role focused on Adobe Journey Optimizer and next-best-action (NBA) enablement, with AJO named as the top must-have and AJO subject-matter expertise valued over a formal architect title; lead-plus-enablement work building on his Campaign-to-AJO migration at CSS. Caveat: US W2-only contract (US work authorization effectively required); client, rate and posting date not stated; page could not be fetched, so open status is unverified.",
-    "issue_number": 106
-  },
-  {
-    "title": "AEP Enterprise Architect !!! Remote",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed 12-month contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/8edb3cf6-ba24-4fe3-b74d-4df65121cab1",
-    "source": "Web",
-    "date_found": "2026-12-11",
-    "fit_note": "Enterprise architect role asking for 10+ years in enterprise architecture with 3-5+ years on Adobe Experience Platform, focused on Real-Time CDP, data collection and activation (USD 70-80/h per search snippet; C2C, W2 or independent contract); enterprise-level architecture on the RT-CDP stack he owns, a step toward the strategic side. Caveat: US contract; details come from a search summary that may blend similar Dice listings (another 'AEP Enterprise Architect' posting is onsite), so scope, rate and open status are unverified (page could not be fetched).",
-    "issue_number": 107
-  },
-  {
-    "title": "AEP Solution Architect -- Remote Job",
-    "company": "KPG99 Inc. (client undisclosed, via Dice)",
-    "location": "Remote, US-listed contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/78230679-f22a-43c9-92db-c118a9adc64b",
-    "source": "Web",
-    "date_found": "2026-12-12",
-    "fit_note": "Solution architect role requiring expertise across RT-CDP, AJO and CJA plus marketing-strategy knowledge, with AEP/RTCDP/AJO/CJA certifications required (client pays for them); the exact stack he owns at CSS, with a strategy component. Caveat: US staffing contract; rate, posting date and open status unverified (page could not be fetched).",
-    "issue_number": 108
-  },
-  {
-    "title": "AEP Data Architect !!! Remote",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed 12-week contract, ~20 h/week (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/eff9ec9d-8106-4dba-aaa2-f642d292533d",
-    "source": "Web",
-    "date_found": "2026-12-12",
-    "fit_note": "Designs end-to-end AEP architecture from ingestion and identity resolution to activation, plus integration with CRM, ERP and data lakes (USD 80-90/h, C2C or independent per search snippet); hands-on architecture work that could run as a part-time side engagement. Caveat: short US contract; details from a search summary, page could not be fetched, open status unverified.",
-    "issue_number": 109
-  },
-  {
-    "title": "AEP Architect",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed 12-month contract, no travel (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/1255769e-dd52-41cc-b567-4c535eb96ec7",
-    "source": "Web",
-    "date_found": "2026-12-12",
-    "fit_note": "Long-term remote AEP architect contract; architecture role on his core platform. Caveat: search snippets also mention Unica and AEM skills, so the scope may lean toward broader Adobe/marketing-tech delivery; pay, client and open status unverified (page could not be fetched).",
-    "issue_number": 110
-  },
-  {
-    "title": "Adobe Architect || Remote",
-    "company": "VeridianTech (client undisclosed, via Dice)",
-    "location": "Remote, US-listed 12+ month contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/8bf982f9-3696-4e81-be41-bea784b6b203",
-    "source": "Web",
-    "date_found": "2026-12-13",
-    "fit_note": "Adobe Experience Cloud technical architect role spanning AEP, Adobe Analytics and Adobe personalization/decisioning tools plus integration architecture across APIs, analytics, personalization and identity systems (posted ~10 hours before this scan per search snippet); architecture across the Adobe stack he owns at CSS. Caveat: US staffing contract; asks for TOGAF and AWS/Azure architect certifications plus 10+ years of web architecture/CMS work in regulated sectors (healthcare/finance), so it may lean toward AEM/web architecture; rate and open status unverified (page could not be fetched).",
-    "issue_number": 111
-  },
-  {
-    "title": "Adobe Architect (AEP/AJO/CJA)",
-    "company": "Diversified Technology, Inc. (via Dice)",
-    "location": "Remote, US-listed (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/5265f5c7-a5dc-49fc-802f-e274cf5c3070",
-    "source": "Web",
-    "date_found": "2026-12-13",
-    "fit_note": "Architect role with AEP as the primary skill (advanced, 6-9 years) and separate AEP, AJO and CJA architect responsibilities; exactly the AEP/AJO/CJA combination he runs solo at CSS. Caveat: US listing (likely US work authorization); contract terms, rate and posting date not stated; page could not be fetched, so open status is unverified.",
-    "issue_number": 112
-  },
-  {
-    "title": "AJO Architect",
-    "company": "Alrek Business Solutions, Inc. (client undisclosed, via Dice)",
-    "location": "Remote, US-listed 6+ month contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/6dec1917-ce3d-4620-89cb-5a8665310059",
-    "source": "Web",
-    "date_found": "2026-12-13",
-    "fit_note": "Advanced Adobe Journey Optimizer architecture role (journey patterns, event model design, AEP profile consumption, AEM integration), with AJO or AEP Architect certification preferred (posted ~6 days ago per search snippet); builds directly on his Campaign-to-AJO migration. Caveat: US staffing contract asking for 12+ years of data architecture experience (more than his 9+); rate and open status unverified (page could not be fetched).",
-    "issue_number": 113
-  },
-  {
-    "title": "Lead Architect (AJO Platform Architect)",
-    "company": "Undisclosed (via Dice; same role appears as Accolite Digital / Bounteous x Accolite)",
-    "location": "Remote, United States-listed contract, ~10 hours/week (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/f3507a56-4327-40cf-83fb-2e91572f55f6",
-    "source": "Web",
-    "date_found": "2026-12-14",
-    "fit_note": "Part-time lead architect on a Digital Experience Platforms / MarTech team covering journey orchestration, CDP, loyalty and offer management: leads client discovery, turns business goals into technical specs and oversees build, test and deployment; needs 2+ years of journey orchestration (1+ on AJO) and leadership of 3+ AJO implementations, so it fits his Campaign-to-AJO migration and could run as a side engagement. Caveat: US contract at ~10 h/week; pay not stated; page could not be fetched, so posting date and open status are unverified.",
-    "issue_number": 114
-  },
-  {
-    "title": "Adobe Journey Optimizer (AJO) Implementation & Architecture Lead",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed contract (W2; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/42b87655-4b14-4e41-a199-4ce258603d7a",
-    "source": "Web",
-    "date_found": "2026-12-14",
-    "fit_note": "Senior lead (10+ years) who designs and delivers the AJO platform end to end, combining architecture ownership with hands-on implementation; the architect-who-still-builds profile he is after, on the AJO stack he is rolling out at CSS. Caveat: US W2 contract (US work authorization effectively required); several duplicate Dice listings exist (e.g. dice.com/job-detail/f5c83619-8b66-467b-86b2-b311209c206b); rate and posting date not stated; page could not be fetched, so open status is unverified.",
-    "issue_number": 115
   }
 ]
