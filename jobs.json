@@ -1,5 +1,27 @@
 [
   {
+    "title": "Senior Adobe Journey Optimizer (AJO) / Adobe Experience Platform (AEP) — Technical Lead / Solution Architect",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed full-time role (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/e5f0607e-d5a9-4a22-ace1-7c7c08e319e1",
+    "source": "Web",
+    "date_found": "2026-12-17",
+    "fit_note": "Full-time AEP technical lead / solution architect across RT-CDP, AJO and Customer Journey Analytics, focused on identity, data modeling and integrations (posted ~1 hour before this scan per search snippet, no travel); a lead-architect role that stays hands-on on exactly the RT-CDP/AJO/CJA stack he owns at CSS. Caveat: US listing (likely US work authorization); employer, pay and seniority details not shown; page could not be fetched, so full scope and open status are unverified.",
+    "issue_number": 121
+  },
+  {
+    "title": "Adobe Experience Platform (AEP) Architect",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, US-listed (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/4e9c2618-99c8-4145-bc83-284fd776234d",
+    "source": "Web",
+    "date_found": "2026-12-17",
+    "fit_note": "Remote AEP architect role asking for 10+ years overall and 5+ years in Adobe Experience Platform, Real-Time CDP and the Adobe Experience Cloud ecosystem; architecture on his core platform. Caveat: US listing (likely US work authorization or a contract setup); 10+ years overall is slightly above his 9+; contract type, pay, posting date and full responsibilities not shown, and the page could not be fetched, so open status is unverified.",
+    "issue_number": 122
+  },
+  {
     "title": "Adobe Experience Platform (AXP) Architect",
     "company": "Undisclosed client (via Dice)",
     "location": "Remote, US-listed contract (eligibility from Switzerland unverified)",
@@ -262,27 +284,5 @@
     "date_found": "2026-12-03",
     "fit_note": "Lead-level architect owning the architecture and implementation of customer data platforms with a focus on data governance and security, at a large Adobe partner (Built In shows CAD 118-159k; posted ~4 days ago per search snippet); architect-plus-builder role in his CDP area. Caveat: Canada-remote (Bounteous says it sponsors visas for eligible candidates), the stack may be broader than Adobe (Analytics, GA4, BigQuery, Snowflake); a US contract twin exists at builtin.com/job/lead-cdp-architect-contract/8718521; page could not be fetched, so open status is unverified.",
     "issue_number": 98
-  },
-  {
-    "title": "Adobe Experience Platform Architect",
-    "company": "Experis (ManpowerGroup), client undisclosed",
-    "location": "Remote, Poland (Krakow-listed; B2B contract; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://justjoin.it/job-offer/experis-manpower-group-adobe-experience-platform-architect-krakow-architecture",
-    "source": "Web",
-    "date_found": "2026-12-02",
-    "fit_note": "Senior, fully remote AEP architect role on a B2B contract (about USD 45-55/h net per justjoin.it); architect-level work on the platform he owns end to end at CSS. Caveat: staffing-agency contract tied to Poland, so working from Switzerland may not qualify; one copy is tagged 'New' but another shows May 2025, so posting date and open status are unverified (page could not be fetched).",
-    "issue_number": 95
-  },
-  {
-    "title": "Adobe Experience Platform (AEP) Architect",
-    "company": "Blue Acorn iCi",
-    "location": "Remote (US-listed; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://builtin.com/job/aep-adobe-experience-platform-architect/7954530",
-    "source": "Web",
-    "date_found": "2026-12-02",
-    "fit_note": "Senior AEP architect at a large Adobe partner, needing 3+ years hands-on AEP incl. RT-CDP plus AJO, CJA, Web SDK or Data Distiller, with an enablement component (mentoring architects, consultants and client teams); architecture plus hands-on and enablement, matching his target (USD 140-195k). Caveat: US-remote, likely needing US work authorization; different from the Blue Acorn EMEA enterprise architect already tracked; page could not be fetched, so posting date and open status are unverified.",
-    "issue_number": 96
   }
 ]
