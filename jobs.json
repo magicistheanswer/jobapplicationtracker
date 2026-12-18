@@ -1,5 +1,27 @@
 [
   {
+    "title": "CJA Architect (Customer Journey Analytics Architect)",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote (summary also says 'Remote / Hybrid'), US-listed ~6-month contract (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/6f28e3bf-325e-4113-9c53-3e5b38a8bf35",
+    "source": "Web",
+    "date_found": "2026-12-18",
+    "fit_note": "Architect designing and implementing end-to-end Customer Journey Analytics solutions on AEP, defining data models, schemas and ingestion strategies; asks for 7+ years in digital analytics and CDPs (USD ~70/h, posted ~9 hours before this scan per search snippet); architecture plus hands-on build on CJA, his Adobe Analytics Champion home turf. Caveat: US contract (likely US work authorization); remote vs. hybrid not confirmed; client unnamed; page could not be fetched, so open status is unverified.",
+    "issue_number": 123
+  },
+  {
+    "title": "Adobe Analytics Engineering & Customer Journey Analytics Architect",
+    "company": "Undisclosed client (via Dice)",
+    "location": "Remote, USA-listed contract (W2 or independent; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/bf485e18-15d6-471f-8d51-906b2bac7afd",
+    "source": "Web",
+    "date_found": "2026-12-18",
+    "fit_note": "Architect role combining Adobe Analytics engineering with Customer Journey Analytics architecture, asking for 8+ years of Adobe Analytics and CJA engineering experience (posted ~11 hours before this scan per search snippet); matches his Adobe Analytics-to-CJA background with a strong hands-on component. Caveat: US contract; Dice labels it mid-to-senior, so it may lean more toward engineering than architecture strategy; rate not shown; page could not be fetched, so open status is unverified.",
+    "issue_number": 124
+  },
+  {
     "title": "Senior Adobe Journey Optimizer (AJO) / Adobe Experience Platform (AEP) — Technical Lead / Solution Architect",
     "company": "Undisclosed client (via Dice)",
     "location": "Remote, US-listed full-time role (eligibility from Switzerland unverified)",
@@ -262,27 +284,5 @@
     "date_found": "2026-12-04",
     "fit_note": "Senior manager/architect role (12+ years) driving end-to-end AEP and AJO implementations, with hands-on RT-CDP setup, schema development, data pipeline configuration and Data Distiller; a lead/architect role that keeps strong hands-on work, matching his AJO migration and RT-CDP ownership. Caveat: US staffing listing on US time zones (likely US work authorization); duplicate postings exist (e.g. dice.com/job-detail/fc1aac8b-0e9a-4e1b-8a9c-3b84457f06c3); page could not be fetched, so posting date and open status are unverified.",
     "issue_number": 100
-  },
-  {
-    "title": "CDP Architect",
-    "company": "Dentsu Creative (dentsu)",
-    "location": "Remote or hybrid, US (New York-listed; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.builtinnyc.com/job/cdp-architect/11767258",
-    "source": "Web",
-    "date_found": "2026-12-03",
-    "fit_note": "Senior CDP architect expecting hands-on depth in an enterprise CDP, preferably Adobe Experience Platform with Real-Time CDP and Journey Optimizer, plus an Expert-level certification (e.g. RT-CDP Developer Expert) within six months; architecture plus hands-on on exactly his stack (Built In shows USD 151-175k, posted ~17 days ago). Caveat: US-listed (likely needs US work authorization); page could not be fetched, so open status is unverified.",
-    "issue_number": 97
-  },
-  {
-    "title": "Lead CDP Architect",
-    "company": "Bounteous",
-    "location": "Remote, Canada (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://builtin.com/job/lead-cdp-architect/8705529",
-    "source": "Web",
-    "date_found": "2026-12-03",
-    "fit_note": "Lead-level architect owning the architecture and implementation of customer data platforms with a focus on data governance and security, at a large Adobe partner (Built In shows CAD 118-159k; posted ~4 days ago per search snippet); architect-plus-builder role in his CDP area. Caveat: Canada-remote (Bounteous says it sponsors visas for eligible candidates), the stack may be broader than Adobe (Analytics, GA4, BigQuery, Snowflake); a US contract twin exists at builtin.com/job/lead-cdp-architect-contract/8718521; page could not be fetched, so open status is unverified.",
-    "issue_number": 98
   }
 ]
