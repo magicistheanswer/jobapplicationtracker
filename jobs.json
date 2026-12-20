@@ -1,5 +1,16 @@
 [
   {
+    "title": "CJA Architect (Remote)",
+    "company": "Pacific Consultancy Services (via Dice)",
+    "location": "Remote, US-listed 12-month contract (W2, C2C or independent; listing says sponsorship possible; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.dice.com/job-detail/0c7d0f69-359a-4652-9e59-abd92974196a",
+    "source": "Web",
+    "date_found": "2026-12-20",
+    "fit_note": "Architect who owns the analytics structure of a business-wide AEP integration program: defines the Customer Journey Analytics reference architecture, designs data integration from AEP and Journey Optimizer sources, builds A/B test reporting and sets governance standards; asks for 8-12+ years in digital analytics, data architecture or MarTech plus architect-level CJA and AEP data model experience (posted ~13 days before this scan per search snippet). Architecture plus governance on CJA/AJO, his Adobe Analytics Champion home turf. Caveat: US contract; pay 'depends on experience'; page could not be fetched, so open status is unverified.",
+    "issue_number": 128
+  },
+  {
     "title": "AEP Architect",
     "company": "Cognizant",
     "location": "Remote, US-based candidates only per the LATAM listing (a UK/Ireland version of the same requisition is hybrid); eligibility from Switzerland unlikely",
