@@ -1,5 +1,38 @@
 [
   {
+    "title": "Data Architect (Adobe Analytics to Customer Journey Analytics)",
+    "company": "Undisclosed Switzerland-based partner company (via Jobgether)",
+    "location": "Remote, listed for Switzerland; open across EMEA, Central Europe preferred",
+    "work_mode": "remote",
+    "url": "https://freehire.me/jobs/data-architect-adobe-analytics-to-customer-journey-analytics-jobgether-ulbrklla",
+    "source": "Web",
+    "date_found": "2026-12-22",
+    "fit_note": "Moves a company's analytics from Adobe Analytics to CJA on Adobe Experience Platform: assesses the current setup, designs the target architecture and defines data governance and reconciliation; architecture with hands-on Web SDK work, and one of the few remote listings tagged Switzerland. Caveat: 1-3 year contract via an intermediary; aggregator shows '1+ yrs' experience; very likely the same engagement as the Allshore Talent AA-to-CJA role tracked in November (issue #77), so check before applying twice; posting date unclear. Page could not be fetched, so open status is unverified.",
+    "issue_number": null
+  },
+  {
+    "title": "Data Architect (100% Remote) (EMEA Only)",
+    "company": "Allshore Talent",
+    "location": "Remote, EMEA only (a Jobgether version of a similar role is listed for Switzerland; eligibility unverified)",
+    "work_mode": "remote",
+    "url": "https://allshoretalent.recruitee.com/o/data-architect-100-remote-emea-only",
+    "source": "Web",
+    "date_found": "2026-12-22",
+    "fit_note": "Senior data architect (10+ years) covering data strategy, modeling, advanced SQL, governance, migrations and streaming/batch ingestion on Adobe Experience Platform; Python scripting and an RTCDP certification are nice-to-haves. Architecture plus build, close to the data side of AEP. Caveat: clients are in the US/Canada with core hours on Central Time (afternoon/evening in Switzerland); staffing firm; more database-focused than strategic; posting date not shown. Page could not be fetched, so open status is unverified.",
+    "issue_number": null
+  },
+  {
+    "title": "AEP Solution Architect",
+    "company": "Undisclosed digital experience consultancy (via Digital Republic Talent)",
+    "location": "Remote, listed as Poland / Remote (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://digitalrepublictalent.com/jobs/aep-solution-architect-digital-experience-consultancy-retail-poland-remote-75000e-90000e/",
+    "source": "Web",
+    "date_found": "2026-12-22",
+    "fit_note": "Permanent role owning the technical direction of personalisation programmes on Adobe Experience Platform for a large UK retailer: hands-on AEP and Real-Time CDP architecture, XDM schema design, identity resolution, data governance and consent (DULE). Strong match for an architect who still builds. Caveat: EUR 75k-90k is low by Swiss standards; may require being based in Poland; posted about 97 days ago per the search result, so it may be filled. Page could not be fetched, so open status is unverified.",
+    "issue_number": null
+  },
+  {
     "title": "RTCDP Architect",
     "company": "Undisclosed client (via Dice)",
     "location": "Remote, US-listed contract (W2 or independent; eligibility from Switzerland unverified)",
@@ -295,38 +328,5 @@
     "date_found": "2026-12-09",
     "fit_note": "Long-term freelance/contract engagement (12+ months, ASAP start, extension possible) for multiple Adobe multi-solution architects, with RT-CDP, AJO and CJA required plus team-lead experience; architect-plus-lead work on exactly the stack he owns at CSS, and a European client in his time zone. Caveat: recruiter repost (Wynwood Tech, US) with the client unnamed; freelance only, rate and posting date not stated; a twin listing exists at jobs.disabilitytalent.org/jobs/486031080-remote-adobe-experience-cloud-multi-solution-architect; page could not be fetched, so open status is unverified.",
     "issue_number": 104
-  },
-  {
-    "title": "Solution Architect – Adobe Journey Optimizer B2B",
-    "company": "Blue Acorn iCi",
-    "location": "Remote, US-listed (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.builtinboston.com/job/solution-architect-adobe-journey-optimizer-b2b/9888452",
-    "source": "Web",
-    "date_found": "2026-12-07",
-    "fit_note": "Senior solution architect leading the strategy, architecture and delivery of enterprise B2B marketing transformations on AJO B2B with AEP, mentoring architects and consultants (Built In shows USD 140-195k, posted ~6 days ago); strategy-plus-architecture role building on his AJO migration experience. Caveat: US-remote (likely US work authorization), B2B focus brings Marketo/Salesforce into scope; another aggregator dates it to July, so it may be a repost; page could not be fetched, so open status is unverified.",
-    "issue_number": 101
-  },
-  {
-    "title": "Senior Adobe Solution Architect (100% Remote)",
-    "company": "Allshore Talent",
-    "location": "Remote; listed countries include several EMEA ones (e.g. Poland, Romania, Latvia, Lithuania, Serbia) plus LATAM; Switzerland not confirmed",
-    "work_mode": "remote",
-    "url": "https://allshoretalent.recruitee.com/o/adobe-solution-architect-100-remote",
-    "source": "Web",
-    "date_found": "2026-12-07",
-    "fit_note": "Senior Adobe solution architect role (7+ years in solution architecture, Adobe consulting, martech or data engineering) from the staffing firm behind several Adobe CJA/AEP architect engagements; architect-level work across the Adobe stack. Caveat: contract via a staffing firm; country list may not include Switzerland and a dailyremote copy lists US/Uruguay; posting date, scope and open status unverified (page could not be fetched).",
-    "issue_number": 102
-  },
-  {
-    "title": "Adobe Experience Platform Architect (AEP/AJO)",
-    "company": "Antal Sp. z o.o.",
-    "location": "100% remote, Region: Europe (B2B contract; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://freehire.me/jobs/adobe-experience-platform-consultant-aep-ajo-antal-sp-z-o-o-s2bert7c",
-    "source": "Web",
-    "date_found": "2026-12-07",
-    "fit_note": "Fully remote, Europe-wide AEP/AJO architect role on a B2B contract, on exactly the AEP and Journey Optimizer stack he runs at CSS. Caveat: recruiter (Antal, Poland) listing posted Sep 23, 2026 per the aggregator, so it may already be filled; seniority, client and pay not stated; page could not be fetched, so open status is unverified.",
-    "issue_number": 103
   }
 ]
