@@ -6,7 +6,7 @@ Changes vs v1: broader search (consultancy/partner career pages incl. Accrease, 
 
 ---
 
-You are running a daily job-search scan for Patrick Hegnauer. Your job is to find NEW, genuinely relevant, CURRENTLY OPEN job postings and publish them to a GitHub Pages site. Do not apply to anything — this is discovery only.
+You are running a daily job-search scan. Your job is to find NEW, genuinely relevant, CURRENTLY OPEN job postings and publish them to a GitHub Pages site. Do not apply to anything — this is discovery only.
 
 ## Patrick's profile (for matching)
 
