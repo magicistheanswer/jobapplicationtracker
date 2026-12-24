@@ -1,5 +1,27 @@
 [
   {
+    "title": "Digital Analytics & MarTech Specialist",
+    "company": "Swisscard AECS GmbH",
+    "location": "Horgen / Zurich region, Switzerland; remote work and part-time from 80% possible",
+    "work_mode": "hybrid",
+    "url": "https://jobs.swisscard.ch/job/Horgen-Digital-Analytics-&-MarTech-Specialist/1459518033/",
+    "source": "Web",
+    "date_found": "2026-12-24",
+    "fit_note": "Swiss in-house role within reach of Lucerne on his exact stack: owns the AdTech, analytics and tracking infrastructure, evolves the analytics, data and reporting strategy, works in Adobe Journey Analytics and develops the Adobe Real-Time CDP; asks for 5+ years, deep AEP/RT-CDP experience and fluent German. Caveat: 'Specialist' title and no explicit architect mandate, so it may be a sideways step (an Equal.Jobs copy calls it 'Senior Digital Analytics & MarTech Lead'); strong Power BI experience required; exact remote/office split unclear; direct applications only. Mirror copies date from late November 2026; page could not be fetched, so open status is unverified.",
+    "issue_number": null
+  },
+  {
+    "title": "Adobe Experience Platform Architect",
+    "company": "H&R Block (via Mediabistro)",
+    "location": "Remote, listed as Missouri, US (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.mediabistro.com/jobs/3540140718-adobe-experience-platform-architect",
+    "source": "Web",
+    "date_found": "2026-12-24",
+    "fit_note": "Senior in-house owner of the company's Adobe Experience Platform investment: multi-year roadmap, end-to-end architecture, XDM schemas and identity stitching, governance, plus AJO, CJA and Target; close to the strategic-but-still-technical step he wants. Asks for 7+ years in martech/analytics and 3-5 on Adobe Experience Cloud. Caveat: full-time US employee role (USD 101k-162k), so US residence or work authorization is likely needed; leans toward governance and leadership; listing is about 2 months old and could not be fetched, so open status is unverified.",
+    "issue_number": null
+  },
+  {
     "title": "Data Architect (Adobe Analytics to Customer Journey Analytics)",
     "company": "Undisclosed Switzerland-based partner company (via Jobgether)",
     "location": "Remote, listed for Switzerland; open across EMEA, Central Europe preferred",
@@ -317,16 +339,5 @@
     "date_found": "2026-12-10",
     "fit_note": "Digital architect designing system and application architectures on Adobe Experience Platform for digital experience goals and advising senior client leadership (USD 70-80/h, posted ~14 hours before this scan per search snippet); architecture-plus-advisory work on his core platform, a step toward the strategic side. Caveat: US contract (IC/W2/C2C, likely US work authorization), telecom domain experience asked for, occasional travel; client unnamed; page could not be fetched, so full scope and open status are unverified.",
     "issue_number": 105
-  },
-  {
-    "title": "Adobe Multi-Solution Architects (100% remote, ASAP, 12+ months)",
-    "company": "Wynwood Tech LLC (for an undisclosed German tech company)",
-    "location": "100% remote (client is a German tech company; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.mediabistro.com/jobs/2379876503-adobe-multi-solution-architects-100-remote-asap-12-months",
-    "source": "Web",
-    "date_found": "2026-12-09",
-    "fit_note": "Long-term freelance/contract engagement (12+ months, ASAP start, extension possible) for multiple Adobe multi-solution architects, with RT-CDP, AJO and CJA required plus team-lead experience; architect-plus-lead work on exactly the stack he owns at CSS, and a European client in his time zone. Caveat: recruiter repost (Wynwood Tech, US) with the client unnamed; freelance only, rate and posting date not stated; a twin listing exists at jobs.disabilitytalent.org/jobs/486031080-remote-adobe-experience-cloud-multi-solution-architect; page could not be fetched, so open status is unverified.",
-    "issue_number": 104
   }
 ]
