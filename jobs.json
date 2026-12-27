@@ -1,5 +1,16 @@
 [
   {
+    "title": "AEP / Adobe CJA Solution Consultant",
+    "company": "Masentó GmbH (freelance project, client undisclosed)",
+    "location": "100% remote, Munich-based client; nearshore Europe preferred (eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://www.freelancermap.de/projekt/aep-adobe-cja-solution-consultant",
+    "source": "Web",
+    "date_found": "2026-12-27",
+    "fit_note": "Part-time freelance project on an Adobe Experience Platform transformation: Customer Journey Analytics solution work, analytics migration, requirements analysis and leading stakeholder workshops; asks for 3+ years of hands-on CJA plus strong AEP and RT-CDP, with AJO a plus. Close to his CSS stack and mixes advisory with hands-on work. Caveat: 6-month contract (extension possible) at 40-50% load, so a side engagement rather than a permanent move; 'Consultant' title, not an architect mandate; working language English; same agency as the Senior AEP Solution / Data Architect project tracked earlier (issue #66). Listing is about 67 days old per the search result and could not be fetched, so open status is unverified.",
+    "issue_number": null
+  },
+  {
     "title": "Digital Analytics & MarTech Specialist",
     "company": "Swisscard AECS GmbH",
     "location": "Horgen / Zurich region, Switzerland; remote work and part-time from 80% possible",
@@ -273,38 +284,5 @@
     "date_found": "2026-12-13",
     "fit_note": "Advanced Adobe Journey Optimizer architecture role (journey patterns, event model design, AEP profile consumption, AEM integration), with AJO or AEP Architect certification preferred (posted ~6 days ago per search snippet); builds directly on his Campaign-to-AJO migration. Caveat: US staffing contract asking for 12+ years of data architecture experience (more than his 9+); rate and open status unverified (page could not be fetched).",
     "issue_number": 113
-  },
-  {
-    "title": "AEP Solution Architect -- Remote Job",
-    "company": "KPG99 Inc. (client undisclosed, via Dice)",
-    "location": "Remote, US-listed contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/78230679-f22a-43c9-92db-c118a9adc64b",
-    "source": "Web",
-    "date_found": "2026-12-12",
-    "fit_note": "Solution architect role requiring expertise across RT-CDP, AJO and CJA plus marketing-strategy knowledge, with AEP/RTCDP/AJO/CJA certifications required (client pays for them); the exact stack he owns at CSS, with a strategy component. Caveat: US staffing contract; rate, posting date and open status unverified (page could not be fetched).",
-    "issue_number": 108
-  },
-  {
-    "title": "AEP Data Architect !!! Remote",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed 12-week contract, ~20 h/week (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/eff9ec9d-8106-4dba-aaa2-f642d292533d",
-    "source": "Web",
-    "date_found": "2026-12-12",
-    "fit_note": "Designs end-to-end AEP architecture from ingestion and identity resolution to activation, plus integration with CRM, ERP and data lakes (USD 80-90/h, C2C or independent per search snippet); hands-on architecture work that could run as a part-time side engagement. Caveat: short US contract; details from a search summary, page could not be fetched, open status unverified.",
-    "issue_number": 109
-  },
-  {
-    "title": "AEP Architect",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed 12-month contract, no travel (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/1255769e-dd52-41cc-b567-4c535eb96ec7",
-    "source": "Web",
-    "date_found": "2026-12-12",
-    "fit_note": "Long-term remote AEP architect contract; architecture role on his core platform. Caveat: search snippets also mention Unica and AEM skills, so the scope may lean toward broader Adobe/marketing-tech delivery; pay, client and open status unverified (page could not be fetched).",
-    "issue_number": 110
   }
 ]
