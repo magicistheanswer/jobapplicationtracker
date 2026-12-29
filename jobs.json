@@ -1,5 +1,16 @@
 [
   {
+    "title": "Adobe Data Architect",
+    "company": "WIRE IT",
+    "location": "Remote, for candidates in the UK or Germany (Portugal-based consultancy; eligibility from Switzerland unverified)",
+    "work_mode": "remote",
+    "url": "https://freehire.me/jobs/adobe-data-architect-wire-it-q33dwwbb",
+    "source": "Web",
+    "date_found": "2026-12-29",
+    "fit_note": "Designs enterprise customer-data architectures on Adobe Experience Platform, ideally with Real-Time CDP, covering event-driven data models, APIs/JSON and GDPR privacy-by-design; asks for 5+ years as a data architect with strong hands-on AEP work, so it is architecture that stays technical, and it touches his consent-management experience. Caveat: listed for the UK or Germany only, so ask whether working from Switzerland is possible; more data-architecture than strategy; posting date, pay and contract terms not shown; aggregator copy that could not be fetched, so open status is unverified.",
+    "issue_number": null
+  },
+  {
     "title": "AEP / Adobe CJA Solution Consultant",
     "company": "Masentó GmbH (freelance project, client undisclosed)",
     "location": "100% remote, Munich-based client; nearshore Europe preferred (eligibility from Switzerland unverified)",
@@ -229,27 +240,5 @@
     "date_found": "2026-12-15",
     "fit_note": "Multi-solution architect at a large Adobe partner owning architecture design, configuration, testing and deployment across Adobe Experience Cloud products (Analytics, Target, Campaign and more), plus architecture documentation and estimation; architect who still builds, with multiple Adobe certifications preferred. Caveat: US/Canada remote with some client travel; scope may lean toward older Experience Cloud tools (Audience Manager, AEM) rather than AEP/CJA/AJO; posting date, pay and open status unverified (page could not be fetched).",
     "issue_number": 117
-  },
-  {
-    "title": "Lead Architect (AJO Platform Architect)",
-    "company": "Undisclosed (via Dice; same role appears as Accolite Digital / Bounteous x Accolite)",
-    "location": "Remote, United States-listed contract, ~10 hours/week (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/f3507a56-4327-40cf-83fb-2e91572f55f6",
-    "source": "Web",
-    "date_found": "2026-12-14",
-    "fit_note": "Part-time lead architect on a Digital Experience Platforms / MarTech team covering journey orchestration, CDP, loyalty and offer management: leads client discovery, turns business goals into technical specs and oversees build, test and deployment; needs 2+ years of journey orchestration (1+ on AJO) and leadership of 3+ AJO implementations, so it fits his Campaign-to-AJO migration and could run as a side engagement. Caveat: US contract at ~10 h/week; pay not stated; page could not be fetched, so posting date and open status are unverified.",
-    "issue_number": 114
-  },
-  {
-    "title": "Adobe Journey Optimizer (AJO) Implementation & Architecture Lead",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed contract (W2; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/42b87655-4b14-4e41-a199-4ce258603d7a",
-    "source": "Web",
-    "date_found": "2026-12-14",
-    "fit_note": "Senior lead (10+ years) who designs and delivers the AJO platform end to end, combining architecture ownership with hands-on implementation; the architect-who-still-builds profile he is after, on the AJO stack he is rolling out at CSS. Caveat: US W2 contract (US work authorization effectively required); several duplicate Dice listings exist (e.g. dice.com/job-detail/f5c83619-8b66-467b-86b2-b311209c206b); rate and posting date not stated; page could not be fetched, so open status is unverified.",
-    "issue_number": 115
   }
 ]
