@@ -218,27 +218,5 @@
     "date_found": "2026-12-16",
     "fit_note": "Client-facing AEP architect needing SME-level experience in RTCDP, CJA, AJO and Data Distiller (12+ year profiles preferred); a senior architect role on the full stack he runs, with an advisory component. Caveat: US contract; work mode not confirmed (a similar Dice listing describes an 'onsite lead' despite a Remote label), and 12+ years exceeds his 9+; page could not be fetched, so pay and open status are unverified.",
     "issue_number": 120
-  },
-  {
-    "title": "Adobe Journey Optimizer Architect (AJO Architect)",
-    "company": "Hudson Manpower (client undisclosed)",
-    "location": "Remote, US-listed (Dallas, TX); contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://hudsonmanpower.recruitee.com/o/adobe-journey-optimizer-architectajo-architect",
-    "source": "Web",
-    "date_found": "2026-12-15",
-    "fit_note": "Architect role needing deep Adobe Journey Optimizer, Real-Time CDP and next-best-action decisioning expertise (USD 80-100/h per search snippet); architect-plus-builder work on the AJO/RT-CDP stack he is rolling out at CSS. Caveat: US staffing contract (likely US work authorization); client, duration and posting date not stated; page could not be fetched, so open status is unverified.",
-    "issue_number": 116
-  },
-  {
-    "title": "Adobe Multi-Solution Architect (MSA)",
-    "company": "Perficient",
-    "location": "Remote, US or Canada (Colorado-listed; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.builtincolorado.com/job/adobe-multi-solution-architect-msa/12820826",
-    "source": "Web",
-    "date_found": "2026-12-15",
-    "fit_note": "Multi-solution architect at a large Adobe partner owning architecture design, configuration, testing and deployment across Adobe Experience Cloud products (Analytics, Target, Campaign and more), plus architecture documentation and estimation; architect who still builds, with multiple Adobe certifications preferred. Caveat: US/Canada remote with some client travel; scope may lean toward older Experience Cloud tools (Audience Manager, AEM) rather than AEP/CJA/AJO; posting date, pay and open status unverified (page could not be fetched).",
-    "issue_number": 117
   }
 ]
