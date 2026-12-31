@@ -185,38 +185,5 @@
     "date_found": "2026-12-17",
     "fit_note": "Remote AEP architect role asking for 10+ years overall and 5+ years in Adobe Experience Platform, Real-Time CDP and the Adobe Experience Cloud ecosystem; architecture on his core platform. Caveat: US listing (likely US work authorization or a contract setup); 10+ years overall is slightly above his 9+; contract type, pay, posting date and full responsibilities not shown, and the page could not be fetched, so open status is unverified.",
     "issue_number": 122
-  },
-  {
-    "title": "Adobe Experience Platform (AXP) Architect",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/79c477c7-c69c-4292-a5cd-0ad9860195b4",
-    "source": "Web",
-    "date_found": "2026-12-16",
-    "fit_note": "Architect role asking for 8-12+ years in MarTech, data or digital architecture plus technical-lead or solution-architect experience on large Adobe Experience Platform programs, Adobe certification preferred (USD ~70/h, posted ~5 hours before this scan per search snippet); lead-architect work on his core platform that still keeps hands-on depth. Caveat: US contract (likely US work authorization); client and duration not stated; page could not be fetched, so full scope and open status are unverified.",
-    "issue_number": 118
-  },
-  {
-    "title": "AEP/AJO/CJA Architect (Remote Consultant)",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, US-listed contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/61a0ed12-6d77-4797-8659-92a61aba63e6",
-    "source": "Web",
-    "date_found": "2026-12-16",
-    "fit_note": "Remote consultant designing and overseeing a customer data platform on Adobe Real-Time CDP, covering ingestion, identity resolution and governance and working with the AJO and CJA teams; architecture across the exact RT-CDP/AJO/CJA trio he owns solo at CSS. Caveat: US contract; title, rate, seniority and posting date come from search snippets only (page could not be fetched), so open status is unverified.",
-    "issue_number": 119
-  },
-  {
-    "title": "AEP Architect (RTCDP / CJA / AJO / Data Distiller SME)",
-    "company": "Undisclosed client (via Dice)",
-    "location": "US-listed; remote surfaced in search but not confirmed (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/6acb0ba4-6b9b-4d1d-b1d2-5cd92c4667bc",
-    "source": "Web",
-    "date_found": "2026-12-16",
-    "fit_note": "Client-facing AEP architect needing SME-level experience in RTCDP, CJA, AJO and Data Distiller (12+ year profiles preferred); a senior architect role on the full stack he runs, with an advisory component. Caveat: US contract; work mode not confirmed (a similar Dice listing describes an 'onsite lead' despite a Remote label), and 12+ years exceeds his 9+; page could not be fetched, so pay and open status are unverified.",
-    "issue_number": 120
   }
 ]
