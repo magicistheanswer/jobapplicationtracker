@@ -141,27 +141,5 @@
     "date_found": "2026-12-19",
     "fit_note": "Architect role designing and implementing solutions on Adobe Experience Platform and related Experience Cloud products; architect-who-builds work on his core platform. Caveat: US W2 contract (US work authorization effectively required); pay 'depends on experience'; client, posting date and full scope not shown; page could not be fetched, so open status is unverified.",
     "issue_number": 127
-  },
-  {
-    "title": "CJA Architect (Customer Journey Analytics Architect)",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote (summary also says 'Remote / Hybrid'), US-listed ~6-month contract (eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/6f28e3bf-325e-4113-9c53-3e5b38a8bf35",
-    "source": "Web",
-    "date_found": "2026-12-18",
-    "fit_note": "Architect designing and implementing end-to-end Customer Journey Analytics solutions on AEP, defining data models, schemas and ingestion strategies; asks for 7+ years in digital analytics and CDPs (USD ~70/h, posted ~9 hours before this scan per search snippet); architecture plus hands-on build on CJA, his Adobe Analytics Champion home turf. Caveat: US contract (likely US work authorization); remote vs. hybrid not confirmed; client unnamed; page could not be fetched, so open status is unverified.",
-    "issue_number": 123
-  },
-  {
-    "title": "Adobe Analytics Engineering & Customer Journey Analytics Architect",
-    "company": "Undisclosed client (via Dice)",
-    "location": "Remote, USA-listed contract (W2 or independent; eligibility from Switzerland unverified)",
-    "work_mode": "remote",
-    "url": "https://www.dice.com/job-detail/bf485e18-15d6-471f-8d51-906b2bac7afd",
-    "source": "Web",
-    "date_found": "2026-12-18",
-    "fit_note": "Architect role combining Adobe Analytics engineering with Customer Journey Analytics architecture, asking for 8+ years of Adobe Analytics and CJA engineering experience (posted ~11 hours before this scan per search snippet); matches his Adobe Analytics-to-CJA background with a strong hands-on component. Caveat: US contract; Dice labels it mid-to-senior, so it may lean more toward engineering than architecture strategy; rate not shown; page could not be fetched, so open status is unverified.",
-    "issue_number": 124
   }
 ]
